@@ -1,0 +1,59 @@
+:root {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  color: #101010;
+  background: #f2f5f8;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+}
+
+.container {
+  max-width: 720px;
+  margin: 0 auto;
+  padding: 24px;
+}
+
+.subtitle {
+  margin-top: -8px;
+  color: #4f5b67;
+}
+
+.record-btn {
+  margin: 16px 0;
+  padding: 12px 18px;
+  border: none;
+  background: #0b6cf0;
+  color: white;
+  font-size: 16px;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.record-btn:disabled {
+  opacity: 0.7;
+  cursor: not-allowed;
+}
+
+.panel {
+  background: white;
+  border-radius: 10px;
+  padding: 12px 16px;
+  margin-top: 12px;
+  border: 1px solid #e1e6ec;
+}
+
+.error {
+  color: #b42318;
+  font-weight: 600;
+}
+
+.api {
+  margin-top: 18px;
+  color: #4f5b67;
+  font-size: 14px;
+}
