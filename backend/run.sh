@@ -13,10 +13,10 @@ fi
 
 PY_MAJOR="$("$PYTHON_BIN" -c 'import sys; print(sys.version_info.major)')"
 PY_MINOR="$("$PYTHON_BIN" -c 'import sys; print(sys.version_info.minor)')"
-if [[ "$PY_MAJOR" -ne 3 || "$PY_MINOR" -lt 10 || "$PY_MINOR" -gt 11 ]]; then
+if [[ "$PY_MAJOR" -ne 3 || "$PY_MINOR" -lt 10 || "$PY_MINOR" -gt 12 ]]; then
   echo "Unsupported Python version: $("$PYTHON_BIN" --version 2>&1)"
-  echo "This project currently requires Python 3.10 or 3.11 (TTS dependency is not available on 3.12+)."
-  echo "Try: PYTHON_BIN=python3.11 ./run.sh"
+  echo "This project requires Python 3.10, 3.11, or 3.12 (coqui-tts is not available on 3.13+)."
+  echo "Try: PYTHON_BIN=python3.12 ./run.sh"
   exit 1
 fi
 

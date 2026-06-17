@@ -40,3 +40,7 @@ pnpm-debug.log*
 *.temp
 tmp/
 temp/
+
+# Session data (recordings, transcripts, SQLite DB — PHI, never commit)
+data/
+backend/data/

@@ -4,5 +4,11 @@ python-multipart>=0.0.9
 python-dotenv>=1.0.1
 requests>=2.31.0
 faster-whisper>=1.0.0
-TTS>=0.22.0
-setuptools<81
+# Maintained fork of Coqui TTS (idiap). Same `TTS` import namespace, supports
+# Python 3.10-3.12 (the original archived `TTS` package caps out at 3.11).
+coqui-tts>=0.24.0
+# coqui-tts needs transformers>=4.57 but breaks on the 5.x line, which removed
+# transformers.pytorch_utils.isin_mps_friendly. Pin to the 4.57.x line.
+transformers>=4.57,<5
+pyannote.audio>=3.1.0
+numpy>=1.22.0

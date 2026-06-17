@@ -57,3 +57,139 @@ body {
   color: #4f5b67;
   font-size: 14px;
 }
+
+.controls select {
+  padding: 6px 8px;
+  border-radius: 6px;
+  border: 1px solid #c7d0da;
+  font-size: 15px;
+}
+
+.hint {
+  color: #6b7785;
+  font-size: 13px;
+  margin: 6px 0;
+}
+
+.record-btn.stop {
+  background: #b42318;
+}
+
+.rec-dot {
+  margin-left: 12px;
+  color: #b42318;
+  font-weight: 600;
+  animation: pulse 1.2s infinite;
+}
+
+@keyframes pulse {
+  0%, 100% { opacity: 1; }
+  50% { opacity: 0.3; }
+}
+
+.transcript {
+  white-space: pre-wrap;
+  line-height: 1.5;
+}
+
+.ask-row {
+  display: flex;
+  gap: 8px;
+}
+
+.ask-row input {
+  flex: 1;
+  padding: 8px 10px;
+  border-radius: 6px;
+  border: 1px solid #c7d0da;
+  font-size: 15px;
+}
+
+.ask-row button,
+.relabel button,
+.history-head button.link {
+  padding: 8px 14px;
+  border: none;
+  border-radius: 6px;
+  background: #0b6cf0;
+  color: white;
+  cursor: pointer;
+  font-size: 14px;
+}
+
+.reply {
+  margin-top: 10px;
+  padding: 8px 12px;
+  background: #eef4ff;
+  border-radius: 8px;
+}
+
+.result audio {
+  width: 100%;
+  margin: 8px 0 12px;
+}
+
+.diarized .seg {
+  margin: 4px 0;
+  line-height: 1.45;
+}
+
+.diarized .speaker {
+  font-weight: 700;
+  color: #0b6cf0;
+}
+
+.notes {
+  white-space: pre-wrap;
+  background: #f7f9fc;
+  border: 1px solid #e1e6ec;
+  border-radius: 8px;
+  padding: 12px;
+  font-family: 'Segoe UI', Tahoma, sans-serif;
+  line-height: 1.5;
+}
+
+.relabel-row {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin: 4px 0;
+}
+
+.relabel-row span {
+  width: 120px;
+  color: #4f5b67;
+}
+
+.relabel-row input {
+  padding: 6px 8px;
+  border-radius: 6px;
+  border: 1px solid #c7d0da;
+}
+
+.history-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.history {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.history li {
+  margin: 4px 0;
+}
+
+.history button.link,
+button.link {
+  background: none;
+  border: none;
+  color: #0b6cf0;
+  cursor: pointer;
+  padding: 4px 0;
+  font-size: 14px;
+  text-align: left;
+}
