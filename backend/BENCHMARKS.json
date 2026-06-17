@@ -1,0 +1,61 @@
+{
+  "asr": [
+    {
+      "model": "tiny",
+      "device": "cpu",
+      "compute_type": "int8",
+      "load_s": 0.16,
+      "audio_s": 145.2,
+      "proc_s": 4.49,
+      "rtf": 0.031,
+      "wer_pct": 10.59
+    },
+    {
+      "model": "base",
+      "device": "cpu",
+      "compute_type": "int8",
+      "load_s": 0.23,
+      "audio_s": 145.2,
+      "proc_s": 8.3,
+      "rtf": 0.057,
+      "wer_pct": 9.41
+    },
+    {
+      "model": "small",
+      "device": "cpu",
+      "compute_type": "int8",
+      "load_s": 0.37,
+      "audio_s": 145.2,
+      "proc_s": 22.96,
+      "rtf": 0.158,
+      "wer_pct": 7.65
+    },
+    {
+      "model": "medium",
+      "device": "cpu",
+      "compute_type": "int8",
+      "load_s": 1.34,
+      "audio_s": 145.2,
+      "proc_s": 73.46,
+      "rtf": 0.506,
+      "wer_pct": 7.06
+    }
+  ],
+  "tts": {
+    "model": "tts_models/en/ljspeech/tacotron2-DDC",
+    "sentences": 3,
+    "chars": 161,
+    "proc_s": 1.36,
+    "audio_s": 12.1,
+    "rtf": 0.113
+  },
+  "diarization": {
+    "model": "pyannote/speaker-diarization-community-1",
+    "audio_s": 12.5,
+    "proc_s": 2.09,
+    "rtf": 0.166,
+    "der_pct": 3.59,
+    "ref_speakers": 2,
+    "hyp_speakers": 2
+  }
+}
